@@ -1,0 +1,192 @@
+/* ========================== */
+/* RESET & DASAR */
+/* ========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f6f8fb;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* ========================== */
+/* NAVBAR */
+/* ========================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #0a84ff, #0077cc);
+  padding: 15px 25px;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.back-btn {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back-btn:hover {
+  color: #dadada;
+}
+
+/* ========================== */
+/* DETAIL CONTAINER */
+/* ========================== */
+.detail-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ========================== */
+/* CARD PESANAN */
+/* ========================== */
+.pesanan-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.pesanan-card:hover {
+  transform: translateY(-5px);
+}
+
+.pesanan-card img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+
+.info h3 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.info p {
+  font-size: 15px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+/* ========================== */
+/* TOMBOL JUMLAH */
+/* ========================== */
+.jumlah {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.jumlah button {
+  background: #0a84ff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.jumlah button:hover {
+  background: #0066cc;
+}
+
+.jumlah input {
+  width: 60px;
+  text-align: center;
+  font-size: 16px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+/* ========================== */
+/* BUTTON AKSI BAWAH */
+/* ========================== */
+.action-btns {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 14px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: background 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+/* Tombol Tambah Pesanan Lain */
+.tambah-lain {
+  background: #d34747;
+}
+
+.tambah-lain:hover {
+  background: #e69500;
+}
+
+/* Tombol Bayar Pesanan */
+.bayar {
+  background: #28a745;
+}
+
+.bayar:hover {
+  background: #1e7e34;
+}
+
+/* ========================== */
+/* RESPONSIVE */
+/* ========================== */
+@media (max-width: 600px) {
+  .pesanan-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .pesanan-card img {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .jumlah {
+    justify-content: center;
+  }
+
+  .action-btns {
+    flex-direction: column;
+  }
+}

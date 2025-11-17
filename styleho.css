@@ -1,0 +1,63 @@
+/* Tambahan style agar cocok dengan home.php */
+
+.produk-title {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.form-keranjang {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.btn-keranjang {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-keranjang:hover {
+  background: linear-gradient(90deg, #0059d4, #00a2e0);
+}
+
+.btn-tambah {
+  margin: 10px 0 15px;
+  background-color: #e3f2fd;
+  color: #0072ff;
+  border: 1px solid #0072ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-tambah:hover {
+  background-color: #0072ff;
+  color: white;
+  border: none;
+}
+
+.produk-card {
+  position: relative;
+  text-align: center;
+}
+
+.produk-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.produk-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease-in;
+}

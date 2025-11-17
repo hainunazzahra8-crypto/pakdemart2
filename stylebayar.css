@@ -1,0 +1,171 @@
+/* ========== Global ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f6f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* ========== Container Utama ========== */
+.container {
+  display: flex;
+  gap: 25px;
+  max-width: 1000px;
+  width: 100%;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ========== KIRI: Produk ========== */
+.left-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid #eee;
+  padding-right: 20px;
+}
+
+.back-btn {
+  align-self: flex-start;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: #007bff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.product-img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  object-fit: cover;
+}
+
+.left-box h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.left-box p {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.total-box {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.total-box h3 {
+  margin-top: 5px;
+  color: #28a745;
+  font-size: 20px;
+}
+
+/* ========== KANAN: Pembayaran ========== */
+.right-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right-box h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.input-group input,
+.input-group select {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #007bff;
+}
+
+/* ========== Tombol Bayar ========== */
+.btn-bayar {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.btn-bayar:hover {
+  background: #218838;
+}
+
+/* ========== Responsif ========== */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .left-box {
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    padding-right: 0;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+  }
+
+  .product-img {
+    max-width: 200px;
+  }
+
+  .right-box {
+    width: 100%;
+  }
+}
